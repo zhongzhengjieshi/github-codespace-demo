@@ -5,9 +5,12 @@
     "ghcr.io/devcontainers/features/anaconda:2": {},
     "ghcr.io/devcontainers/features/node:1": {
       "version": "20"
+    },
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.12"
     }
   },
-  "postCreateCommand": "echo '=== Cloning repo ===' && cd /home/codespace && git clone https://github.com/zhongzhengjieshi/github-codespace-demo.git repo && cd repo && echo '=== DSH ready ===' && echo 'Set key: export CUSTOM_SX_API_KEY=your_key' && echo 'Run: npx dsh start'",
+  "postCreateCommand": "echo '=== Cloning repo ===' && cd /home/codespace && git clone https://github.com/zhongzhengjieshi/github-codespace-demo.git repo && cd repo && echo '=== Installing deps ===' && python3 setup_check.py --fix && echo '=== Done ===' && echo 'Set key: export CUSTOM_SX_API_KEY=your_key' && echo 'Run: npx dsh start'",
   "forwardPorts": [
     3000,
     8080,
