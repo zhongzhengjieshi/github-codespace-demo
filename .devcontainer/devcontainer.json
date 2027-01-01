@@ -1,0 +1,17 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {},
+    "ghcr.io/devcontainers/features/anaconda:2": {},
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "20"
+    }
+  },
+  "postCreateCommand": "echo '=== Cloning repo ===' && cd /home/codespace && git clone https://github.com/zhongzhengjieshi/github-codespace-demo.git repo && cd repo && echo '=== DSH ready ===' && echo 'Set key: export CUSTOM_SX_API_KEY=your_key' && echo 'Run: npx dsh start'",
+  "forwardPorts": [
+    3000,
+    8080,
+    8888
+  ],
+  "postAttachCommand": "conda activate base"
+}
