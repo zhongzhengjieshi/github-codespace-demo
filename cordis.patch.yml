@@ -1,0 +1,22 @@
+# DSH Codespace config - Spark model
+- id: llm-pi-ai
+  name: "@deepseek-ai/dsh-llm-pi-ai"
+  config:
+    providers:
+      custom-sx:
+        displayName: spark
+        api: openai-completions
+        baseURL: https://maas-api.cn-huabei-1.xf-yun.com/v2
+        apiKeyEnv: CUSTOM_SX_API_KEY
+        models:
+          - compat:
+              chatTemplateKwargs: {}
+              chatTemplateArgs: {}
+            id: spark-x2.6-4b
+            input:
+              - text
+        compat:
+          supportsDeveloperRole: false
+          supportsStore: false
+          maxTokensField: max_tokens
+          requiresReasoningContentOnAssistantMessages: true
