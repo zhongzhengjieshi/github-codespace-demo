@@ -1,0 +1,346 @@
+{
+  "cast": {
+    "me": "red",
+    "boss": "lunchlady",
+    "mia": "mia",
+    "jax": "jax",
+    "zoe": "zoe"
+  },
+  "beats": [
+    {
+      "text": "在扎啤小镇，打嗝必须先举手。",
+      "set": "dining_room",
+      "place": {
+        "me": [
+          -7.5,
+          0.5,
+          0
+        ],
+        "boss": [
+          0,
+          -3,
+          0
+        ],
+        "zoe": [
+          7.5,
+          0.5,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "zoe",
+          "do": "fall",
+          "at": "w0"
+        },
+        {
+          "who": "boss",
+          "do": "wave",
+          "at": "w0"
+        },
+        {
+          "who": "me",
+          "do": "face",
+          "face": "shock",
+          "at": "w3"
+        }
+      ],
+      "sfx": [
+        [
+          "sparkle",
+          "w0",
+          0.5
+        ]
+      ],
+      "life": [
+        2,
+        2
+      ]
+    },
+    {
+      "text": "我憋了半天，嗝在喉咙里排队。",
+      "set": "dining_room",
+      "place": {
+        "me": [
+          -7.5,
+          0.5,
+          0
+        ],
+        "boss": [
+          0,
+          -3,
+          0
+        ],
+        "zoe": [
+          7.5,
+          0.5,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "me",
+          "do": "face",
+          "face": "smug",
+          "at": "w0"
+        }
+      ],
+      "sfx": [
+        [
+          "sparkle",
+          "w2",
+          0.5
+        ]
+      ],
+      "life": [
+        2,
+        2
+      ]
+    },
+    {
+      "text": "我举起右手，全桌安静。",
+      "set": "dining_room",
+      "place": {
+        "me": [
+          -7.5,
+          0.5,
+          0
+        ],
+        "boss": [
+          0,
+          -3,
+          0
+        ],
+        "zoe": [
+          7.5,
+          0.5,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "me",
+          "do": "wave",
+          "at": "w0"
+        },
+        {
+          "who": "zoe",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "boss",
+          "do": "point",
+          "xy": [
+            -7.5,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "sfx": [
+        [
+          "boing",
+          "w1",
+          0.4
+        ]
+      ],
+      "life": [
+        2,
+        2
+      ]
+    },
+    {
+      "text": "嗝却自己溜走了。",
+      "set": "dining_room",
+      "place": {
+        "me": [
+          -7.5,
+          0.5,
+          0
+        ],
+        "boss": [
+          0,
+          -3,
+          0
+        ],
+        "zoe": [
+          7.5,
+          0.5,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "me",
+          "do": "face",
+          "face": "confused",
+          "at": "w0"
+        }
+      ],
+      "sfx": [
+        [
+          "whoosh",
+          "w1",
+          0.4
+        ]
+      ],
+      "life": [
+        2,
+        2
+      ]
+    },
+    {
+      "text": "老板判：手举了，嗝没打。",
+      "set": "dining_room",
+      "place": {
+        "me": [
+          -7.5,
+          0.5,
+          0
+        ],
+        "boss": [
+          0,
+          -3,
+          0
+        ],
+        "zoe": [
+          7.5,
+          0.5,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "boss",
+          "do": "point",
+          "xy": [
+            -7.5,
+            0.5
+          ],
+          "at": "w2"
+        },
+        {
+          "who": "me",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        },
+        {
+          "who": "zoe",
+          "do": "face",
+          "face": "joy",
+          "at": "w6"
+        }
+      ],
+      "sfx": [
+        [
+          "sparkle",
+          "w1",
+          0.5
+        ]
+      ],
+      "life": [
+        2,
+        2
+      ],
+      "shots": [
+        {
+          "on": "boss",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": "w2"
+        },
+        {
+          "on": "me",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": "w5"
+        },
+        {
+          "on": "zoe",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": "w6"
+        }
+      ]
+    },
+    {
+      "text": "算平局，全桌笑瘫了。",
+      "set": "dining_room",
+      "place": {
+        "me": [
+          -7.5,
+          0.5,
+          0
+        ],
+        "boss": [
+          0,
+          -3,
+          0
+        ],
+        "zoe": [
+          7.5,
+          0.5,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "me",
+          "do": "face",
+          "face": "joy",
+          "at": "w0"
+        },
+        {
+          "who": "zoe",
+          "do": "fall",
+          "at": "w3"
+        },
+        {
+          "who": "boss",
+          "do": "wave",
+          "at": "w4"
+        }
+      ],
+      "sfx": [
+        [
+          "boing",
+          "w1",
+          0.4
+        ]
+      ],
+      "life": [
+        2,
+        2
+      ],
+      "shots": [
+        {
+          "on": "me",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": "w0"
+        },
+        {
+          "on": "zoe",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": "w3"
+        },
+        {
+          "on": "boss",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": "w4"
+        }
+      ]
+    }
+  ]
+}

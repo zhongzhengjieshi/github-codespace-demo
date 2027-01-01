@@ -1,0 +1,27 @@
+# Large binary assets (download separately or regenerate)
+*.mp4
+*.wav
+*.ttc
+*.pyc
+__pycache__/
+*.mp3
+*.ogg
+
+# Generated output
+bounce/clips/*/out.mp4
+bounce/clips/*/silent.mp4
+bounce/clips/*/audio/
+
+# Large asset files (compressed separately)
+assets/fonts/
+assets/anims/r15.json
+assets/anims/r6.json
+assets/textures/*_nrm.jpg
+assets/textures/*_col.jpg
+assets/models/
+assets/avatars_classic/*/body.png
+assets/avatars_classic/*/avatar.json
+examples/demo/
+
+# Python
+*.egg-info

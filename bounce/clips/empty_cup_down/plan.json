@@ -1,0 +1,384 @@
+{
+  "cast": {
+    "me": "red",
+    "boss": "lunchlady",
+    "mia": "mia",
+    "jax": "jax",
+    "zoe": "zoe"
+  },
+  "beats": [
+    {
+      "text": "在扎啤小镇，空杯必须倒扣在桌上。",
+      "set": "dining_room",
+      "place": {
+        "me": [
+          -7.5,
+          0.5,
+          0
+        ],
+        "boss": [
+          0,
+          -3,
+          0
+        ],
+        "zoe": [
+          7.5,
+          0.5,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "zoe",
+          "do": "fall",
+          "at": "w0"
+        },
+        {
+          "who": "boss",
+          "do": "wave",
+          "at": "w0"
+        },
+        {
+          "who": "me",
+          "do": "face",
+          "face": "shock",
+          "at": "w3"
+        }
+      ],
+      "sfx": [
+        [
+          "sparkle",
+          "w0",
+          0.5
+        ]
+      ],
+      "life": [
+        2,
+        2
+      ]
+    },
+    {
+      "text": "我喝得干干净净，杯底朝天。",
+      "set": "dining_room",
+      "place": {
+        "me": [
+          -7.5,
+          0.5,
+          0
+        ],
+        "boss": [
+          0,
+          -3,
+          0
+        ],
+        "zoe": [
+          7.5,
+          0.5,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "me",
+          "do": "face",
+          "face": "smug",
+          "at": "w0"
+        }
+      ],
+      "sfx": [
+        [
+          "sparkle",
+          "w4",
+          0.5
+        ]
+      ],
+      "life": [
+        2,
+        2
+      ]
+    },
+    {
+      "text": "我把杯子倒扣，咚的一声。",
+      "set": "dining_room",
+      "place": {
+        "me": [
+          -7.5,
+          0.5,
+          0
+        ],
+        "boss": [
+          0,
+          -3,
+          0
+        ],
+        "zoe": [
+          7.5,
+          0.5,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "me",
+          "do": "face",
+          "face": "smug",
+          "at": "w0"
+        },
+        {
+          "who": "zoe",
+          "do": "face",
+          "face": "shock",
+          "at": "w3"
+        },
+        {
+          "who": "boss",
+          "do": "point",
+          "xy": [
+            -7.5,
+            0.5
+          ],
+          "at": "w4"
+        }
+      ],
+      "sfx": [
+        [
+          "thud",
+          "w2",
+          0.5
+        ]
+      ],
+      "life": [
+        2,
+        2
+      ]
+    },
+    {
+      "text": "杯底冒出一朵啤酒花。",
+      "set": "dining_room",
+      "place": {
+        "me": [
+          -7.5,
+          0.5,
+          0
+        ],
+        "boss": [
+          0,
+          -3,
+          0
+        ],
+        "zoe": [
+          7.5,
+          0.5,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "me",
+          "do": "face",
+          "face": "shock",
+          "at": "w0"
+        },
+        {
+          "who": "zoe",
+          "do": "face",
+          "face": "joy",
+          "at": "w3"
+        }
+      ],
+      "props": [
+        {
+          "name": "啤酒花",
+          "pos": [
+            0,
+            1.2,
+            0
+          ],
+          "size": [
+            1.3,
+            1.3,
+            1.3
+          ],
+          "color": "#facc15"
+        }
+      ],
+      "shots": [
+        {
+          "on": "prop:啤酒花",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": "w2"
+        }
+      ],
+      "sfx": [
+        [
+          "sparkle",
+          "w2",
+          0.5
+        ]
+      ],
+      "life": [
+        2,
+        2
+      ]
+    },
+    {
+      "text": "老板说：倒扣的空杯，是向全镇要下一杯。",
+      "set": "dining_room",
+      "place": {
+        "me": [
+          -7.5,
+          0.5,
+          0
+        ],
+        "boss": [
+          0,
+          -3,
+          0
+        ],
+        "zoe": [
+          7.5,
+          0.5,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "boss",
+          "do": "wave",
+          "at": "w0"
+        },
+        {
+          "who": "boss",
+          "do": "point",
+          "xy": [
+            -7.5,
+            0.5
+          ],
+          "at": "w2"
+        },
+        {
+          "who": "me",
+          "do": "face",
+          "face": "shock",
+          "at": "w3"
+        },
+        {
+          "who": "zoe",
+          "do": "face",
+          "face": "joy",
+          "at": "w5"
+        }
+      ],
+      "sfx": [
+        [
+          "sparkle",
+          "w1",
+          0.5
+        ]
+      ],
+      "life": [
+        2,
+        2
+      ],
+      "shots": [
+        {
+          "on": "boss",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": "w0"
+        },
+        {
+          "on": "boss",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": "w2"
+        },
+        {
+          "on": "me",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": "w3"
+        }
+      ]
+    },
+    {
+      "text": "全镇排队，等我碰杯。",
+      "set": "dining_room",
+      "place": {
+        "me": [
+          -7.5,
+          0.5,
+          0
+        ],
+        "boss": [
+          0,
+          -3,
+          0
+        ],
+        "zoe": [
+          7.5,
+          0.5,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "me",
+          "do": "face",
+          "face": "smug",
+          "at": "w0"
+        },
+        {
+          "who": "zoe",
+          "do": "face",
+          "face": "joy",
+          "at": "w3"
+        },
+        {
+          "who": "boss",
+          "do": "wave",
+          "at": "w4"
+        }
+      ],
+      "sfx": [
+        [
+          "boing",
+          "w2",
+          0.4
+        ]
+      ],
+      "life": [
+        2,
+        2
+      ],
+      "shots": [
+        {
+          "on": "me",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": "w0"
+        },
+        {
+          "on": "zoe",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": "w3"
+        },
+        {
+          "on": "boss",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": "w4"
+        }
+      ]
+    }
+  ]
+}
